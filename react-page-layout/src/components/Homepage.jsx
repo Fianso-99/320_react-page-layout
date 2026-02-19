@@ -5,7 +5,8 @@ import EmployeeList from "./EmployeeList";
 function Homepage() {
   return (
     <div className="homepage">
-      <Header />
+      {/* Pass the title prop here */}
+      <Header title="Employee Directory" />
       <SearchBar />
       <EmployeeList />
     </div>

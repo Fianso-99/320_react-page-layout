@@ -1,11 +1,14 @@
+
+
 import "./App.css"; 
-// Import your new Homepage component
 import Homepage from "./components/Homepage";
+import EmployeePage from "./components/EmployeePage";
 
 function App() {
   return (
-    <div className="App">
+    <div className="app-container">
       <Homepage />
+      <EmployeePage />
     </div>
   );
 }

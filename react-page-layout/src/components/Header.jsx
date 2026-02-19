@@ -1,8 +1,10 @@
-function Header() {
+// src/components/Header.jsx
+function Header({ title }) {
   return (
-    <header className="header">
-      <h3>Employee Directory</h3>
-    </header>
+    <div className="header">
+      <h3>{title}</h3>
+    </div>
   );
 }
+
 export default Header;

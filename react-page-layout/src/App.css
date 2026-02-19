@@ -1,67 +1,27 @@
-#root {
-  max-width: 1280px;
-  margin: 0 auto;
-  padding: 2rem;
-  text-align: center;
-}
-
-.logo {
-  height: 6em;
-  padding: 1.5em;
-  will-change: filter;
-  transition: filter 300ms;
-}
-.logo:hover {
-  filter: drop-shadow(0 0 2em #646cffaa);
-}
-.logo.react:hover {
-  filter: drop-shadow(0 0 2em #61dafbaa);
-}
-
-@keyframes logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  a:nth-of-type(2) .logo {
-    animation: logo-spin infinite 20s linear;
-  }
-}
-
-.card {
-  padding: 2em;
-}
-
-.read-the-docs {
-  color: #888;
-}
-
-
-/* Base Styles */
-body {
-  font-family: Arial, sans-serif;
+/* Layout - Main Split Screen */
+.app-container {
   display: flex;
   justify-content: center;
-  padding: 20px;
+  align-items: flex-start;
+  gap: 20px;
+  padding: 40px;
   background-color: #f4f4f4;
+  min-height: 100vh;
 }
 
-/* Homepage Container */
-.homepage {
-  width: 350px;
+/* Page Containers */
+.homepage, .employee-page {
+  width: 400px;
   background-color: white;
-  border: 2px solid #ccc;
+  border: 1px solid #ccc;
+  min-height: 600px;
+  box-sizing: border-box;
 }
 
-/* Header */
+/* Centered Header */
 .header {
   text-align: center;
-  padding: 10px;
+  padding: 15px;
   border-bottom: 1px solid #ddd;
 }
 
@@ -69,53 +29,63 @@ body {
   margin: 0;
 }
 
-/* Search Bar */
+/* Longer Search Bar */
 .search-bar {
   padding: 10px;
 }
 
 .search-bar input {
-  width: 100%;
-  padding: 8px;
-  box-sizing: border-box; /* Ensures padding doesn't break width */
+  width: 100%; /* Stretch to full width */
+  padding: 10px;
+  box-sizing: border-box; /* Prevents overflow */
   border: 1px solid #bbb;
   border-radius: 4px;
 }
 
-/* Employee List */
-.employee-list {
-  padding: 0;
-}
-
-/* Employee List Item */
+/* Employee List Items */
 .employee-item {
   display: flex;
   align-items: center;
-  padding: 10px;
+  padding: 15px;
   border-bottom: 1px solid #eee;
-  cursor: pointer;
 }
 
-.employee-item:hover {
-  background-color: #f9f9f9;
-}
-
-/* Simulated Avatar */
-.avatar {
-  width: 50px;
-  height: 50px;
-  background-color: #e0e0e0;
+.avatar-img {
+  width: 60px;
+  height: 60px;
   border-radius: 50%;
   margin-right: 15px;
+  object-fit: cover;
 }
 
-.info h4 {
-  margin: 0;
-  font-size: 1.1rem;
+/* Employee Details (Right Side) */
+.detail-info {
+  text-align: center;
+  padding: 20px;
 }
 
-.info p {
-  margin: 0;
-  color: #777;
-  font-size: 0.9rem;
+.large-avatar {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  margin: 0 auto 20px;
+  object-fit: cover;
+  display: block;
+}
+
+/* 2x2 Button Grid */
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  padding: 20px;
+}
+
+.contact-btn {
+  background-color: #eeeeee;
+  border: 1px solid #ddd;
+  padding: 15px;
+  border-radius: 4px;
+  font-weight: bold;
+  cursor: pointer;
 }
